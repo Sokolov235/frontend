@@ -1,0 +1,20 @@
+.logo {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    color: #2f80ed;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.logo_place_header {
+    position: absolute;
+    top: 30px;
+    left: 64px;
+    z-index: 3;
+}
+
+.logo_place_footer {
+    /* Стили для футера */
+    margin-bottom: 20px;
+}
